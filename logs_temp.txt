@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "doctor_id": "siddheshwar ",
+    "date": "2026-07-14",
+    "type": "Video Call",
+    "products": "done",
+    "notes": "done ",
+    "follow_up_date": "2026-07-23",
+    "priority": "High"
+  },
+  {
+    "id": 2,
+    "doctor_id": 1,
+    "date": "2026-07-10",
+    "type": "Visit",
+    "products": "Lipitor, Zocor",
+    "notes": "Discussed cardiological treatment patterns. The doctor was receptive to trials.",
+    "follow_up_date": "2026-07-20",
+    "priority": "High"
+  },
+  {
+    "id": 3,
+    "doctor_id": 2,
+    "date": "2026-07-12",
+    "type": "Video Call",
+    "products": "Lyrica",
+    "notes": "Follow-up on neural treatments. Shared technical documentation links via email.",
+    "follow_up_date": "2026-08-01",
+    "priority": "Medium"
+  },
+  {
+    "id": 4,
+    "doctor_id": 3,
+    "date": "2026-07-13",
+    "type": "Phone Call",
+    "products": "Keytruda",
+    "notes": "Brief inquiry regarding clinical trial updates and active patient recruitments.",
+    "follow_up_date": "2026-07-18",
+    "priority": "Critical"
+  },
+  {
+    "id": 5,
+    "doctor_id": 4,
+    "date": "2026-07-14",
+    "type": "Email",
+    "products": "Pediatect",
+    "notes": "Information bulletin sent to pediatrician regarding pediatric updates.",
+    "follow_up_date": "",
+    "priority": "Low"
+  },
+  {
+    "id": 6,
+    "doctor_id": 1,
+    "date": "2026-07-14",
+    "type": "Visit",
+    "products": "Panadol",
+    "notes": "Follow up in a week",
+    "follow_up_date": "2026-07-21",
+    "priority": "High"
+  }
+]
